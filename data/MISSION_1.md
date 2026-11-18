@@ -1,5 +1,22 @@
 # 📷 Firmware archives for MISSION 1 (H26.02):
 
+- **04.10.00** - Date: *20261117*:
+	- **Original Firmware URL**: https://device-firmware.gp-static.com/71/0ec51635d16074d15136d5004021a37366ed222e/H26.02/camera_fw/04.10.00/UPDATE.zip
+	- **Archive backup on GitHub repo**: https://github.com/KonradIT/gopro-firmware-archive/releases/download/H26.02_04.10.00/H26.02-04_10_00-20261117-firmware.zip
+	- **Release Notes**:
+            MISSION 1 v4.1 | November 17, 2026
+			
+			NEW FEATURES
+			
+			  * Adds focus peaking and focus assist support
+			
+			BUG FIXES AND USABILITY IMPROVEMENTS
+			
+			  * Improves playback experience in media gallery
+			  * General bug fixes
+			  * General user interface improvements
+			
+			
 - **04.01.00** - Date: *20261013*:
 	- **Original Firmware URL**: https://device-firmware.gp-static.com/71/a72181e941e15d5c55febc6b331f61804399b688/H26.02/camera_fw/04.01.00/UPDATE.zip
 	- **Archive backup on GitHub repo**: https://github.com/KonradIT/gopro-firmware-archive/releases/download/H26.02_04.01.00/H26.02-04_01_00-20261013-firmware.zip
